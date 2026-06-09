@@ -1,0 +1,17 @@
+#todo-form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    width: 500px;
+    margin: auto;
+}
+
+.cardTask {
+    width: 500px;
+    margin: 10px auto;
+}
+
+#todoInput {
+    width: 80%;
+    padding: 10px;
+}
